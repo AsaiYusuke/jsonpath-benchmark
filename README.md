@@ -68,16 +68,16 @@ Performance Detail:
 
 |  Rank  | Library                        |   Time (ns/op) |   Memory (B/op) |   Allocations (allocs/op) |   Relative speed (fastest = 1x) |
 |:------:|:-------------------------------|---------------:|----------------:|--------------------------:|--------------------------------:|
-|   1    | AsaiYusuke/JSONPath (reuse)    |          80.18 |               0 |                         0 |                           1.00x |
-|   2    | AsaiYusuke/JSONPath            |         109.20 |              64 |                         1 |                           1.36x |
-|   3    | Yalp/JSONPath                  |         191.20 |             160 |                         5 |                           2.38x |
-|   4    | oliveagle/JsonPath             |         232.80 |             160 |                         5 |                           2.90x |
-|   5    | ohler55/OjG (jp)               |         460.00 |            1264 |                         4 |                           5.74x |
-|   6    | theory/RFC 9535 JSONPath in Go |         476.30 |             464 |                        20 |                           5.94x |
-|   7    | PaesslerAG/JSONPath            |         932.10 |             816 |                        29 |                          11.63x |
-|   8    | vmware-labs/YAML JSONPath      |        1363.00 |            1240 |                        67 |                          17.00x |
-|   9    | Spyzhov/Abstract JSON          |        1575.00 |             968 |                        30 |                          19.64x |
-|   10   | bhmj/JSONSlice                 |        3083.00 |             312 |                        13 |                          38.45x |
+|   1    | AsaiYusuke/JSONPath (reuse)    |          63.58 |               0 |                         0 |                           1.00x |
+|   2    | AsaiYusuke/JSONPath            |          87.41 |              64 |                         1 |                           1.37x |
+|   3    | Yalp/JSONPath                  |         147.00 |             160 |                         5 |                           2.31x |
+|   4    | oliveagle/JsonPath             |         174.40 |             160 |                         5 |                           2.74x |
+|   5    | ohler55/OjG (jp)               |         280.50 |            1264 |                         4 |                           4.41x |
+|   6    | theory/RFC 9535 JSONPath in Go |         409.90 |             464 |                        20 |                           6.45x |
+|   7    | PaesslerAG/JSONPath            |         724.50 |             816 |                        29 |                          11.40x |
+|   8    | vmware-labs/YAML JSONPath      |        1081.00 |            1240 |                        67 |                          17.00x |
+|   9    | Spyzhov/Abstract JSON          |        1255.00 |             968 |                        30 |                          19.74x |
+|   10   | bhmj/JSONSlice                 |        1940.00 |             312 |                        13 |                          30.51x |
 
 ![Simple query benchmark (ns/op)](assets/bench_chart_simple.svg)
 
@@ -104,12 +104,12 @@ Performance Detail:
 
 |  Rank  | Library                        |   Time (ns/op) |   Memory (B/op) |   Allocations (allocs/op) |   Relative speed (fastest = 1x) |
 |:------:|:-------------------------------|---------------:|----------------:|--------------------------:|--------------------------------:|
-|   1    | AsaiYusuke/JSONPath (reuse)    |         769.40 |              80 |                         2 |                           1.00x |
-|   2    | AsaiYusuke/JSONPath            |         812.20 |              96 |                         3 |                           1.06x |
-|   3    | theory/RFC 9535 JSONPath in Go |        2178.00 |            1408 |                        66 |                           2.83x |
-|   4    | ohler55/OjG (jp)               |        3000.00 |            6200 |                        37 |                           3.90x |
-|   5    | Spyzhov/Abstract JSON          |       10167.00 |            5464 |                       222 |                          13.21x |
-|   6    | bhmj/JSONSlice                 |       11963.00 |            1728 |                        35 |                          15.55x |
+|   1    | AsaiYusuke/JSONPath (reuse)    |         615.60 |              80 |                         2 |                           1.00x |
+|   2    | AsaiYusuke/JSONPath            |         644.90 |              96 |                         3 |                           1.05x |
+|   3    | theory/RFC 9535 JSONPath in Go |        1820.00 |            1408 |                        66 |                           2.96x |
+|   4    | ohler55/OjG (jp)               |        2172.00 |            6200 |                        37 |                           3.53x |
+|   5    | bhmj/JSONSlice                 |        7433.00 |            1728 |                        35 |                          12.07x |
+|   6    | Spyzhov/Abstract JSON          |        7869.00 |            5464 |                       222 |                          12.78x |
 
 ![Complex query benchmark (ns/op)](assets/bench_chart_complex.svg)
 
